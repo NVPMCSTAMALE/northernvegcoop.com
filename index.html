@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NVPMCS | Vegetable Cooperative in Tamale, Northern Ghana</title>
+<meta name="description" content="Northern Vegetable Producers and Marketers Cooperative Society Ltd is a vegetable cooperative in Tamale, Northern Ghana. We aggregate, grade and supply fresh tomatoes, pepper, onion and okra from members' farms to bulk buyers across Ghana.">
+<link rel="canonical" href="https://northernvegcoop.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="NVPMCS Ltd">
+<meta property="og:url" content="https://northernvegcoop.com/">
+<meta property="og:title" content="Northern Vegetable Producers and Marketers Cooperative Society Ltd">
+<meta property="og:description" content="Fresh vegetables from Northern Ghana, graded and organised for market.">
+<meta property="og:image" content="https://northernvegcoop.com/assets/nvpmcs-badge.png">
+<meta property="og:image:alt" content="NVPMCS badge: a tomato rising over green fields">
+<meta property="og:locale" content="en_GH">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#1E5631">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Northern Vegetable Producers and Marketers Cooperative Society Ltd",
+  "alternateName": "NVPMCS",
+  "url": "https://northernvegcoop.com/",
+  "logo": "https://northernvegcoop.com/assets/nvpmcs-badge.png",
+  "description": "A vegetable cooperative in Tamale, Northern Ghana, that aggregates, grades and markets members' produce to bulk buyers across Ghana.",
+  "telephone": "+233546913594",
+  "email": "info@northernvegcoop.com",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Tamale",
+    "addressRegion": "Northern Region",
+    "addressCountry": "GH"
+  },
+  "slogan": "From our fields to your market.",
+  "areaServed": "Ghana",
+  "knowsAbout": ["Tomato", "Pepper", "Onion", "Okra", "Vegetable aggregation", "Produce grading"]
+}
+</script>
+<link rel="icon" type="image/svg+xml" href="assets/nvpmcs-app-icon.svg">
+<link rel="apple-touch-icon" href="assets/nvpmcs-app-icon.png">
+<link rel="preload" href="assets/fonts/BarlowCondensed-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/Barlow-400.woff2" as="font" type="font/woff2" crossorigin>
+<!--
+  EDIT BEFORE LAUNCH (search for "UPDATE"):
+  1. Email address: set up the info@northernvegcoop.com mailbox once the domain is bought.
+  2. Registration number in the footer.
+  3. Crops list in "What we supply": confirm with the executive.
+  5. Domain: buy northernvegcoop.com and point it at GitHub Pages (CNAME file is ready).
+-->
+<style>
+/* Brand fonts, served from this site (no Google Fonts needed) */
+@font-face{font-family:"Barlow Condensed";src:url("assets/fonts/BarlowCondensed-600.woff2") format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Barlow Condensed";src:url("assets/fonts/BarlowCondensed-700.woff2") format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Barlow;src:url("assets/fonts/Barlow-400.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Barlow;src:url("assets/fonts/Barlow-500.woff2") format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:Barlow;src:url("assets/fonts/Barlow-600.woff2") format("woff2");font-weight:600;font-display:swap}
+:root{
+  --green:#1E5631; --field:#3E8E41; --rows:#7CC35A; --tomato:#D6452B; --tomato-deep:#B8391F;
+  --yellow:#F2B33D; --sand:#F4F0E6; --ink:#1B2A4A; --muted:#5A6478; --line:#DDD6C8; --white:#FFFFFF;
+  --display:"Barlow Condensed","Arial Narrow",Arial,sans-serif;
+  --body:Barlow,Arial,system-ui,sans-serif;
+  --wrap:1120px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--body);font-size:17px;line-height:1.6;color:var(--ink);background:var(--white)}
+img{max-width:100%;display:block}
+a{color:var(--field)}
+h1,h2,h3{font-family:var(--display);line-height:1.05;margin:0 0 .4em;text-wrap:balance}
+h2{font-size:clamp(2rem,4vw,2.75rem);color:var(--green)}
+h3{font-size:1.45rem;color:var(--ink)}
+p{margin:0 0 1em}
+.wrap{max-width:var(--wrap);margin:0 auto;padding-inline:max(20px,env(safe-area-inset-left))}
+.eyebrow{font-family:var(--display);font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:.95rem;color:var(--field);margin-bottom:.6em}
+section{padding-block:80px}
+section[id]{scroll-margin-top:72px}
+.lead{font-size:1.15rem;max-width:62ch}
+
+/* Header */
+header{position:sticky;top:0;z-index:20;background:var(--green);color:var(--white);border-bottom:3px solid var(--yellow)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--white);text-decoration:none}
+.brand img{width:42px;height:42px}
+.brand span{font-family:var(--display);font-weight:700;font-size:1.5rem;letter-spacing:.06em}
+.menu{display:flex;gap:22px;align-items:center;list-style:none;margin:0;padding:0}
+.menu a{color:var(--white);text-decoration:none;font-weight:500;font-size:.98rem}
+.menu a:hover{color:var(--yellow)}
+.btn{display:inline-block;font-family:var(--display);font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:1.05rem;padding:12px 22px;border-radius:6px;text-decoration:none;border:2px solid transparent;cursor:pointer}
+.btn-yellow{background:var(--yellow);color:var(--green)}
+.btn-yellow:hover{background:#f6c45f}
+.btn-outline{border-color:var(--white);color:var(--white)}
+.btn-outline:hover{background:rgba(255,255,255,.1)}
+.btn-green{background:var(--green);color:var(--white)}
+.btn-green:hover{background:#25683c}
+.menu .btn{padding:8px 16px;font-size:.95rem}
+.toggle{display:none;background:none;border:2px solid rgba(255,255,255,.6);color:var(--white);border-radius:6px;padding:6px 12px;font:600 .95rem var(--body)}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+
+/* Hero */
+.hero{background:var(--green);color:var(--white);padding-block:72px 0;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.hero .eyebrow{color:var(--yellow)}
+.hero h1{font-size:clamp(2.6rem,6vw,4.4rem);color:var(--white)}
+.hero p{color:#DCE9DE;font-size:1.15rem;max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero .slogan{font-family:var(--display);font-weight:600;font-size:1.5rem;letter-spacing:.04em;color:var(--yellow);margin:-.1em 0 .8em}
+.values{background:var(--green);color:var(--white)}
+.values .eyebrow{color:var(--yellow)}
+.values h2{color:var(--white)}
+.values .hl{color:var(--yellow);letter-spacing:.08em}
+.vm{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.vm-text{font-size:1.2rem;line-height:1.55;color:#E6EFE7;margin:0;max-width:52ch}
+.fresh{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.fresh li{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-top:4px solid var(--yellow);border-radius:10px;padding:20px}
+.fresh b{display:block;font-family:var(--display);font-weight:700;font-size:3.2rem;line-height:1;color:var(--yellow);margin-bottom:8px}
+.fresh h3{color:var(--white);margin-bottom:.3em}
+.fresh p{margin:0;color:#DCE9DE;font-size:.95rem}
+@media (max-width:1000px){.fresh{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:700px){.vm{grid-template-columns:1fr;gap:28px}.fresh{grid-template-columns:1fr 1fr}}
+@media (max-width:440px){.fresh{grid-template-columns:1fr}}
+.hero-badge{justify-self:center;width:min(100%,380px)}
+.fields{height:90px;margin-top:64px;background:
+  linear-gradient(var(--yellow),var(--yellow)) center/56px 100% no-repeat,
+  repeating-linear-gradient(90deg,var(--field) 0 70px,var(--rows) 70px 110px);
+  clip-path:polygon(0 100%,0 30%,50% 0,100% 30%,100% 100%)}
+
+/* About */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.objectives{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.objectives li{padding:14px 16px 14px 48px;background:var(--sand);border-radius:8px;position:relative}
+.objectives li::before{content:"";position:absolute;left:18px;top:21px;width:14px;height:14px;border-radius:50%;background:var(--tomato)}
+.facts{display:grid;grid-template-columns:auto 1fr;gap:6px 20px;margin-top:24px;font-size:.98rem}
+.facts dt{font-weight:600;color:var(--muted)}
+.facts dd{margin:0}
+
+/* Services */
+.services{background:var(--sand)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:32px}
+.card{background:var(--white);border-radius:10px;padding:26px;border:1px solid var(--line)}
+.card .ic{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--green);color:var(--yellow);font-family:var(--display);font-weight:700;font-size:1.2rem;margin-bottom:14px}
+.card p{margin:0;color:var(--muted)}
+.supply{margin-top:40px;padding:22px 26px;background:var(--green);color:var(--white);border-radius:10px;display:flex;flex-wrap:wrap;gap:10px 28px;align-items:center}
+.supply strong{font-family:var(--display);font-size:1.3rem;letter-spacing:.04em}
+.supply span{color:#DCE9DE}
+
+/* Buyers */
+.steps{counter-reset:s;list-style:none;margin:32px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.steps li{counter-increment:s;border-top:4px solid var(--field);padding-top:18px}
+.steps li::before{content:counter(s);display:block;font-family:var(--display);font-weight:700;font-size:2.6rem;color:var(--tomato);line-height:1;margin-bottom:8px}
+.steps p{color:var(--muted);margin:0}
+.cta-row{margin-top:36px;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.assure{margin-top:40px;padding:24px 28px;background:var(--sand);border-left:5px solid var(--field);border-radius:8px}
+.assure ul{margin:0;padding-left:1.2em}
+.assure li{margin-bottom:6px}
+.gov{margin-top:16px}
+.foot nav a{margin-left:4px}
+.foot-slogan{font-style:normal;color:var(--yellow);font-family:var(--display);font-weight:600;letter-spacing:.04em}
+
+/* Membership */
+.membership{background:var(--green);color:var(--white)}
+.membership h2{color:var(--white)}
+.membership .eyebrow{color:var(--yellow)}
+.mem-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-top:24px}
+.mem-grid h3{color:var(--yellow)}
+.mem-grid ul,.mem-grid ol{margin:0;padding-left:1.2em;color:#E6EFE7}
+.mem-grid li{margin-bottom:8px}
+.card-show{margin:36px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.card-show img{width:100%;height:auto;border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.28)}
+.cback{aspect-ratio:1082/709;background:var(--sand);color:var(--ink);border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.28);overflow:hidden;display:flex;flex-direction:column;container-type:inline-size}
+.cb-top{background:var(--green);border-bottom:.6cqw solid var(--yellow);display:flex;justify-content:space-between;padding:3.2cqw 6.5cqw;font-family:var(--display);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:3.4cqw;color:var(--white)}
+.cb-top .gs{color:var(--yellow)}
+.cb-body{position:relative;flex:1;padding:3.5cqw 6.5cqw 3cqw;display:flex;flex-direction:column}
+.card-show .cb-wm{position:absolute;right:5cqw;top:6cqw;width:28cqw;border-radius:50%;box-shadow:none;filter:grayscale(1);opacity:.12}
+.cb-body ol{margin:0;padding-left:3.2cqw;font-size:2.4cqw;line-height:1.5;max-width:68cqw;position:relative}
+.cb-sign{margin-top:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:3.5cqw;position:relative}
+.cb-sign span{border-top:.35cqw solid var(--ink);padding-top:1.2cqw;font-family:var(--display);font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-size:2cqw;color:var(--muted)}
+.cb-foot{display:flex;justify-content:space-between;gap:2cqw;margin-top:3.5cqw;font-size:2.1cqw}
+.card-show figcaption{grid-column:1/-1;color:#DCE9DE;font-size:.92rem}
+@media (max-width:700px){.card-show{grid-template-columns:1fr}}
+
+/* Executive */
+.exec{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:32px}
+.person{padding:18px;border:1px solid var(--line);border-radius:10px}
+.person .role{font-family:var(--display);font-weight:600;letter-spacing:.1em;text-transform:uppercase;font-size:.85rem;color:var(--field)}
+.person .name{font-weight:600;margin-top:4px}
+
+/* Contact */
+.contact{background:var(--sand)}
+.contact-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:48px;align-items:start}
+.cinfo{display:grid;gap:18px;margin-top:20px}
+.cinfo div{display:grid;gap:2px}
+.cinfo .k{font-family:var(--display);font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-size:.9rem;color:var(--muted)}
+.cinfo .v{font-size:1.15rem;font-weight:600}
+form{background:var(--white);border:1px solid var(--line);border-radius:10px;padding:26px;display:grid;gap:14px}
+label{font-weight:600;font-size:.95rem;display:grid;gap:6px}
+input,select,textarea{font:inherit;padding:11px 12px;border:1px solid var(--line);border-radius:6px;background:var(--white);color:var(--ink)}
+textarea{min-height:110px;resize:vertical}
+.note{font-size:.88rem;color:var(--muted);margin:0}
+
+
+/* Crop calendar */
+.cal-wrap{overflow-x:auto;margin-top:28px;border:1px solid var(--line);border-radius:10px;background:var(--white)}
+table.cal{border-collapse:collapse;width:100%;min-width:760px;font-size:.95rem}
+.cal th,.cal td{text-align:center;padding:0;height:46px;border-bottom:1px solid var(--line)}
+.cal thead th{font-family:var(--display);font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:.85rem;color:var(--muted);height:40px}
+.cal thead th.now{color:var(--green);box-shadow:inset 0 -3px 0 var(--yellow)}
+.cal .season th{height:30px;font-size:.78rem;letter-spacing:.1em;color:var(--white);border-bottom:none}
+.cal .season .dry{background:#B98B3A}.cal .season .wet{background:var(--field)}
+.cal th.crop{position:sticky;left:0;background:var(--white);text-align:left;padding:0 16px;font-family:var(--body);font-weight:600;font-size:1rem;color:var(--ink);text-transform:none;letter-spacing:0;min-width:150px;width:170px;z-index:1}
+.cal td span{display:block;margin:0 3px;height:26px;border-radius:5px}
+.cal td.now span{outline:2px solid var(--yellow);outline-offset:1px}
+.st-P{background:var(--green)}.st-A{background:var(--rows)}.st-L{background:#DCEFD0}
+.st-N{background:transparent;border:1px dashed var(--line)}
+.st-U{background:repeating-linear-gradient(45deg,#ECE7DB 0 4px,#F7F4EC 4px 8px)}
+.legend{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:16px;font-size:.92rem;color:var(--muted)}
+.legend span{display:inline-flex;align-items:center;gap:8px}
+.legend i{width:22px;height:14px;border-radius:4px;display:inline-block}
+.cal-note{font-size:.9rem;color:var(--muted);margin-top:12px}
+
+/* Footer */
+footer{background:var(--ink);color:#C9D1E3;padding-block:36px;font-size:.92rem}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;align-items:center}
+.foot strong{color:var(--white);font-family:var(--display);font-size:1.1rem;letter-spacing:.04em}
+.foot a{color:var(--yellow)}
+
+@media (max-width:900px){
+  .hero-grid,.about-grid,.mem-grid,.contact-grid{grid-template-columns:1fr}
+  .hero-badge{width:min(70%,280px);order:-1}
+  .cards{grid-template-columns:1fr 1fr}
+  .exec{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:1fr}
+  .toggle{display:block}
+  .menu{display:none;position:absolute;left:0;right:0;top:68px;background:var(--green);flex-direction:column;align-items:flex-start;padding:16px 20px 24px;border-bottom:3px solid var(--yellow)}
+  .menu.open{display:flex}
+}
+@media (max-width:560px){
+  section{padding-block:56px}
+  .cards,.exec{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top"><img src="assets/nvpmcs-mark.svg" alt=""><span>NVPMCS</span></a>
+    <button class="toggle" id="menu-toggle" aria-expanded="false" aria-controls="menu">Menu</button>
+    <ul class="menu" id="menu">
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">What we do</a></li>
+      <li><a href="#calendar">Crop calendar</a></li>
+      <li><a href="#buyers">For buyers</a></li>
+      <li><a href="#membership">Membership</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a class="btn btn-yellow" href="#buyers">Buy from us</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">Registered cooperative · Tamale, Northern Region</div>
+        <h1>Fresh vegetables from Northern Ghana, organised for market.</h1>
+        <p class="slogan">From our fields to your market.</p>
+        <p>Northern Vegetable Producers and Marketers Cooperative Society Ltd brings vegetable farmers and traders together to aggregate, grade and supply produce to bulk buyers across Ghana.</p>
+        <div class="hero-actions">
+          <a class="btn btn-yellow" href="#buyers">Buy from us</a>
+          <a class="btn btn-outline" href="#membership">Become a member</a>
+        </div>
+      </div>
+      <img class="hero-badge" src="assets/nvpmcs-badge.svg" width="380" height="380" alt="NVPMCS badge: a tomato rising over green fields, with the Society's full name in a ring">
+    </div>
+    <div class="fields" aria-hidden="true"></div>
+  </section>
+
+  <section id="about">
+    <div class="wrap about-grid">
+      <div>
+        <div class="eyebrow">About us</div>
+        <h2>Farmers and traders, working as one business</h2>
+        <p class="lead">We are a member-owned cooperative based in Tamale. Our members grow and trade vegetables across the Northern Region. Together we sell in bulk, meet buyers' quality standards and get fairer prices than any one farmer could alone.</p>
+        <dl class="facts">
+          <dt>Legal name</dt><dd>Northern Vegetable Producers and Marketers Cooperative Society Ltd</dd>
+          <dt>Registered under</dt><dd>Co-operative Societies Decree, 1968 (NLCD 252)</dd>
+          <dt>Based in</dt><dd>Tamale, Northern Region, Ghana</dd>
+          <dt>Liability</dt><dd>Limited: each member is liable only up to the shares they hold</dd>
+        </dl>
+        <h3 style="margin-top:28px">How we work</h3>
+        <p>We follow the seven cooperative principles of the International Cooperative Alliance: voluntary and open membership, democratic member control, member economic participation, autonomy, education and training, cooperation among cooperatives, and concern for community.</p>
+        <p>The Society is non-partisan. It does not discriminate on grounds of sex, ethnicity, religion or political opinion in membership, leadership or service.</p>
+      </div>
+      <div>
+        <h3>Our objectives</h3>
+        <ul class="objectives">
+          <li>Organise vegetable farmers and traders into one cooperative business</li>
+          <li>Aggregate, grade, pack and market members' produce to bulk buyers across Ghana</li>
+          <li>Establish and run a vegetable aggregation centre in Tamale</li>
+          <li>Negotiate fair prices and share market information with members</li>
+          <li>Reduce post-harvest losses and promote quality and food-safety standards</li>
+          <li>Link members to inputs, credit, insurance and training</li>
+          <li>Improve members' incomes and contribute to food security</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="values" class="values">
+    <div class="wrap">
+      <div class="vm">
+        <div><div class="eyebrow">Our vision</div><p class="vm-text">A thriving Northern Ghana where every vegetable farmer and trader earns a fair, reliable income from organised markets.</p></div>
+        <div><div class="eyebrow">Our mission</div><p class="vm-text">We organise vegetable producers and marketers to aggregate, grade and sell their produce together. We negotiate fair prices, reduce post-harvest losses, and link members to inputs, credit and training, so they earn more and feed more of Ghana.</p></div>
+      </div>
+      <div class="eyebrow" style="margin-top:56px">Our values</div>
+      <h2>We are <span class="hl">FRESH</span></h2>
+      <ul class="fresh">
+        <li><b aria-hidden="true">F</b><h3>Fairness</h3><p>Every member is treated equally and paid fairly, with clear prices and deductions, and one member, one vote.</p></li>
+        <li><b aria-hidden="true">R</b><h3>Reliability</h3><p>We deliver the quantity and grade we promise, on the date we promise.</p></li>
+        <li><b aria-hidden="true">E</b><h3>Excellence</h3><p>Produce is graded to agreed standards, and we keep improving handling and quality.</p></li>
+        <li><b aria-hidden="true">S</b><h3>Solidarity</h3><p>We are stronger selling together than alone, so members keep their supply commitments.</p></li>
+        <li><b aria-hidden="true">H</b><h3>Honesty</h3><p>Correct weighing, receipts for every payment, and accounts and decisions open to members.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="services" class="services">
+    <div class="wrap">
+      <div class="eyebrow">What we do</div>
+      <h2>From the farm gate to your market</h2>
+      <div class="cards">
+        <div class="card"><h3>Aggregation</h3><p>We bring members' produce together so buyers get the volumes they need from one supplier.</p></div>
+        <div class="card"><h3>Grading and quality</h3><p>Produce is graded to agreed standards before it leaves, so buyers know what they are paying for.</p></div>
+        <div class="card"><h3>Marketing to bulk buyers</h3><p>We supply traders, processors, institutions and markets across Ghana under clear agreements.</p></div>
+        <div class="card"><h3>Market information</h3><p>We share prices and buyer demand with members, so planting matches what the market wants.</p></div>
+        <div class="card"><h3>Post-harvest care</h3><p>Better handling, packing and storage reduce losses between harvest and sale.</p></div>
+        <div class="card"><h3>Inputs, credit and training</h3><p>We link members to quality inputs, finance, insurance and practical training.</p></div>
+      </div>
+      <!-- UPDATE: confirm the crop list with the executive -->
+      <div class="supply"><strong>What we supply</strong><span>Tomatoes and other fresh vegetables grown by our members across the Northern Region.</span></div>
+    </div>
+  </section>
+
+
+  <section id="calendar">
+    <div class="wrap">
+      <div class="eyebrow">Crop calendar</div>
+      <h2>What we can supply, month by month</h2>
+      <p class="lead">Plan your orders around the season. Availability depends on rainfall and members' planting each year, so call us to confirm volumes for your dates.</p>
+      <div class="cal-wrap"><table class="cal" id="cal" aria-describedby="cal-legend"></table></div>
+      <div class="legend" id="cal-legend">
+        <span><i class="st-P"></i>Peak supply</span>
+        <span><i class="st-A"></i>Available</span>
+        <span><i class="st-L"></i>Limited</span>
+      </div>
+      <p class="cal-note">Seasons shown are approximate for the Northern Region: a dry season from about November to April, when vegetables are grown under irrigation, and one rainy season from about May to October. The highlighted column is the current month.</p>
+    </div>
+  </section>
+
+  <section id="buyers">
+    <div class="wrap">
+      <div class="eyebrow">For buyers</div>
+      <h2>Order from one reliable supplier</h2>
+      <p class="lead">Whether you need a few crates or regular supply through the season, ordering takes three steps.</p>
+      <ol class="steps">
+        <li><h3>Tell us what you need</h3><p>Crop, quantity, grade and the date you need it.</p></li>
+        <li><h3>We confirm supply and price</h3><p>We check availability across our members and agree the price and delivery terms with you.</p></li>
+        <li><h3>Receive graded produce</h3><p>Your order is aggregated, graded and packed, then collected or delivered as agreed.</p></li>
+      </ol>
+      <div class="cta-row">
+        <a class="btn btn-green" href="#contact">Send an order enquiry</a>
+        <span class="note">Or call the Chairman on <strong>+233 54 691 3594</strong></span>
+      </div>
+      <div class="assure">
+        <h3>How we protect your order and your money</h3>
+        <ul>
+          <li>Grading standards are published for each crop, covering size, maturity, damage and packaging.</li>
+          <li>Every delivery from a member is weighed and recorded at the aggregation centre.</li>
+          <li>Contracts are in writing and signed by the Chairman and Secretary, or by officers the Executive Committee authorises in writing.</li>
+          <li>Pay only into the Society's own bank account or a mobile money wallet registered in the Society's name. Cash is received only by the Treasurer with one other officer, who issue an official receipt at once. Never pay into a personal account.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="membership" class="membership">
+    <div class="wrap">
+      <div class="eyebrow">Membership</div>
+      <h2>Join the Cooperative</h2>
+      <div class="mem-grid">
+        <div>
+          <h3>Who can join</h3>
+          <ul>
+            <li>Anyone aged 18 or over who grows, aggregates or trades vegetables in the Northern Region</li>
+            <li>Registered farmer groups, associations and cooperatives, as corporate members. A group acts through one named representative and has one vote.</li>
+            <li>Anyone who accepts the Society's Constitution and Bye-Laws</li>
+            <li>Members of another vegetable marketing cooperative in the same area may join only with the Executive Committee's written agreement.</li>
+          </ul>
+          <h3 style="margin-top:28px">What members get</h3>
+          <ul>
+            <li>Access to bulk buyers and better prices</li>
+            <li>Aggregation, grading and marketing services</li>
+            <li>Market information and quality support</li>
+            <li>Links to inputs, credit, insurance and training</li>
+            <li>One vote at General Meetings, however many shares you hold, and the right to stand for office</li>
+            <li>A share of any surplus the members decide to distribute, in proportion to the produce you market through the Society</li>
+            <li>The right to inspect the constitution, register of members, minutes and audited accounts</li>
+          </ul>
+          <h3 style="margin-top:28px">What members commit to</h3>
+          <ul>
+            <li>Pay fees, dues and approved levies on time</li>
+            <li>Deliver produce committed to a Society contract, to the agreed grade, and never side-sell it</li>
+            <li>Follow good agricultural practice and safe pesticide use</li>
+            <li>Attend General Meetings or send an apology</li>
+            <li>To leave, give three months' written notice. Members cannot withdraw in their first two years without the Executive Committee's consent.</li>
+          </ul>
+        </div>
+        <div>
+          <h3>How to join</h3>
+          <ol>
+            <li>Download the membership form below, or collect one from the Secretary, and complete it. Attach a passport photo and name a nominee to receive your shares if you die.</li>
+            <li>Get the form supported by two members in good standing, and sign the declaration.</li>
+            <li>The Executive Committee decides within 60 days. If it refuses, it gives you the reasons in writing, and you may appeal to the next General Meeting.</li>
+            <li>Your membership begins when you pay the entrance fee and at least one share in full, at the rates set by the General Meeting. You then receive a numbered membership card.</li>
+          </ol>
+          <div class="hero-actions">
+            <a class="btn btn-yellow" href="assets/NVPMCS-Membership-Application-Form.pdf" download>Download membership form (PDF)</a>
+            <a class="btn btn-outline" href="#contact">Ask about membership</a>
+          </div>
+        </div>
+      </div>
+      <figure class="card-show">
+        <img src="assets/membership-card-front.png" width="1082" height="709" loading="lazy" alt="Front of the NVPMCS membership card: green card with the badge, member name, membership number, member since date, community and a passport photo space">
+        <div class="cback" role="img" aria-label="Back of the NVPMCS membership card: card rules and signature lines for the member, Chairman and Secretary">
+          <div class="cb-top"><span>NVPMCS LTD</span><span class="gs">Member in good standing</span></div>
+          <div class="cb-body">
+            <img class="cb-wm" src="assets/nvpmcs-mark.svg" alt="">
+            <ol>
+              <li>This card identifies a registered member of the Society and remains its property.</li>
+              <li>It entitles the holder to the Society's services under its Constitution and Bye-Laws while dues are paid.</li>
+              <li>It is not transferable. Report a lost card to the Chairman at once.</li>
+            </ol>
+            <div class="cb-sign"><span>Member</span><span>Chairman</span><span>Secretary</span></div>
+            <div class="cb-foot"><span>If found, please return to the Chairman: <b>+233 54 691 3594</b></span><span>Tamale, Northern Region</span></div>
+          </div>
+        </div>
+        <figcaption>Your membership card, signed by the Chairman and Secretary once your application is approved.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="executive">
+    <div class="wrap">
+      <div class="eyebrow">Leadership</div>
+      <h2>Interim Executive Committee</h2>
+      <p class="lead">Confirmed on 25 October 2026, this committee runs the Society until members elect the first Executive Committee at the first General Meeting.</p>
+      <div class="exec">
+        <div class="person"><div class="role">Chairman</div><div class="name">Mr Abdul-Rahman Amidu</div></div>
+        <div class="person"><div class="role">Vice Chairman</div><div class="name">Alhaji Abdul-Rashid</div></div>
+        <div class="person"><div class="role">Secretary</div><div class="name">Sule Abdul-Rahman</div></div>
+        <div class="person"><div class="role">Treasurer</div><div class="name">Mr Salman Alhassan</div></div>
+        <div class="person"><div class="role">Financial Secretary</div><div class="name">Mr Muhammad</div></div>
+        <div class="person"><div class="role">Organiser</div><div class="name">Afa Ali</div></div>
+        <div class="person"><div class="role">Public Relations Officer</div><div class="name">Mr Sadiq</div></div>
+        <div class="person"><div class="role">Special Advisor</div><div class="name">Afa Abdul-Aziz</div></div>
+        <div class="person"><div class="role">Deputy Organiser</div><div class="name">Afa Seidu</div></div>
+        <div class="person"><div class="role">Deputy Treasurer</div><div class="name">Mr Habib Salifu</div></div>
+        <div class="person"><div class="role">Deputy Financial Secretary</div><div class="name">Mr Abdul-Ghaniyu</div></div>
+      </div>
+      <h3 style="margin-top:44px">How the Society is governed</h3>
+      <div class="cards gov">
+        <div class="card"><h3>General Meeting</h3><p>The highest authority. All members meet at least once a year to elect officers, approve the accounts and budget, and set fees and dues. One member, one vote.</p></div>
+        <div class="card"><h3>Executive Committee</h3><p>Eleven officers, elected by secret ballot for three-year terms, run the Society's business and meet at least once a month.</p></div>
+        <div class="card"><h3>Supervisory Committee and audit</h3><p>Three members outside the Executive check the books, cash and stock every quarter. The accounts are audited every year by or for the Registrar of Co-operatives.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap contact-grid">
+      <div>
+        <div class="eyebrow">Contact</div>
+        <h2>Talk to us</h2>
+        <p class="lead">For orders, membership or partnerships, reach us by phone, WhatsApp or email.</p>
+        <div class="cinfo">
+          <div><span class="k">Phone and WhatsApp</span><span class="v">+233 54 691 3594 (Chairman)</span></div>
+          <!-- UPDATE: replace with the final domain email -->
+          <div><span class="k">Email</span><span class="v"><a href="mailto:info@northernvegcoop.com">info@northernvegcoop.com</a></span></div>
+          <div><span class="k">Location</span><span class="v">Tamale, Northern Region, Ghana</span></div>
+        </div>
+      </div>
+      <form id="enquiry">
+        <h3>Send an enquiry on WhatsApp</h3>
+        <label for="f-name">Your name<input id="f-name" required autocomplete="name"></label>
+        <label for="f-type">Enquiry about
+          <select id="f-type">
+            <option>Buying produce</option>
+            <option>Becoming a member</option>
+            <option>Partnership or support</option>
+            <option>Other</option>
+          </select></label>
+        <label for="f-msg">Message<textarea id="f-msg" required placeholder="For orders: crop, quantity, grade and date needed"></textarea></label>
+        <button class="btn btn-green" type="submit">Send on WhatsApp</button>
+        <p class="note">This opens WhatsApp with your message ready to send to the Chairman. This website does not store what you type. See our <a href="privacy.html">privacy policy</a>.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div><strong>Northern Vegetable Producers and Marketers Cooperative Society Ltd</strong><br>
+      <em class="foot-slogan">From our fields to your market.</em><br>
+      Tamale, Northern Region, Ghana<!-- UPDATE: add " · Registration No. XXXX" --></div>
+    <div>© <span id="yr">2026</span> NVPMCS Ltd · <a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms of use</a> · <a href="#top">Back to top</a></div>
+  </div>
+</footer>
+
+<script>
+  var t=document.getElementById('menu-toggle'),m=document.getElementById('menu');
+  t.addEventListener('click',function(){var o=m.classList.toggle('open');t.setAttribute('aria-expanded',o)});
+  m.addEventListener('click',function(e){if(e.target.tagName==='A'){m.classList.remove('open');t.setAttribute('aria-expanded',false)}});
+
+  /* ===== CROP CALENDAR DATA — confirmed 10 December 2026 =====
+     If you use N or U, add their keys back to the legend in the calendar section.
+     One line per crop. 12 letters, January to December:
+       P = peak supply   A = available   L = limited   N = not available   U = to be confirmed
+     Example: 'NNLAPPPALNNN' */
+  var CROPS = [
+    ['Tomato', 'PPALLAAPPAAP'],
+    ['Pepper', 'AAALAAPPAAAA'],
+    ['Onion',  'PPAALLLLLAPP'],
+    ['Okra',   'LLLLAAPPALLL']
+  ];
+  var LABEL = {P:'Peak supply',A:'Available',L:'Limited',N:'Not available',U:'To be confirmed'};
+  function drawCalendar(){
+    var M=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'], now=new Date().getMonth();
+    var h='<thead><tr class="season"><th class="crop" aria-hidden="true"></th><th class="dry" colspan="4">Dry season</th><th class="wet" colspan="6">Rainy season</th><th class="dry" colspan="2">Dry</th></tr><tr><th class="crop" scope="col">Crop</th>';
+    M.forEach(function(m,i){h+='<th scope="col"'+(i===now?' class="now"':'')+'>'+m+'</th>'});
+    h+='</tr></thead><tbody>';
+    CROPS.forEach(function(c){
+      h+='<tr><th class="crop" scope="row">'+c[0]+'</th>';
+      for(var i=0;i<12;i++){var k=(c[1][i]||'U').toUpperCase(); if(!LABEL[k]) k='U';
+        h+='<td'+(i===now?' class="now"':'')+' title="'+c[0]+', '+M[i]+': '+LABEL[k]+'"><span class="st-'+k+'" aria-label="'+LABEL[k]+'"></span></td>';}
+      h+='</tr>';
+    });
+    document.getElementById('cal').innerHTML=h+'</tbody>';
+  }
+  drawCalendar();
+  document.getElementById('yr').textContent=new Date().getFullYear();
+  document.getElementById('enquiry').addEventListener('submit',function(e){
+    e.preventDefault();
+    var text='Hello NVPMCS, my name is '+document.getElementById('f-name').value+'.\nEnquiry: '+document.getElementById('f-type').value+'\n'+document.getElementById('f-msg').value;
+    window.open('https://wa.me/233546913594?text='+encodeURIComponent(text),'_blank');
+  });
+</script>
+</body>
+</html>
