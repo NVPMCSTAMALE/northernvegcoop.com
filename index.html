@@ -158,6 +158,14 @@ header{position:sticky;top:0;z-index:20;background:var(--green);color:var(--whit
 .foot nav a{margin-left:4px}
 .foot-slogan{font-style:normal;color:var(--yellow);font-family:var(--display);font-weight:600;letter-spacing:.04em}
 
+/* Collapsible detail */
+.more{margin-top:24px;border-top:1px solid var(--line)}
+.more summary{cursor:pointer;list-style:none;font-family:var(--display);font-weight:700;font-size:1.3rem;letter-spacing:.04em;color:var(--green);padding:12px 0}
+.more summary::-webkit-details-marker{display:none}
+.more summary::before{content:"+";display:inline-block;width:1.3em;color:var(--field)}
+.more[open] summary::before{content:"\2212"}
+.membership .more{border-color:rgba(255,255,255,.25)}
+.membership .more summary,.membership .more summary::before{color:var(--yellow)}
 /* Membership */
 .membership{background:var(--green);color:var(--white)}
 .membership h2{color:var(--white)}
@@ -290,9 +298,10 @@ footer{background:var(--ink);color:#C9D1E3;padding-block:36px;font-size:.92rem}
           <dt>Based in</dt><dd>Tamale, Northern Region, Ghana</dd>
           <dt>Liability</dt><dd>Limited: each member is liable only up to the shares they hold</dd>
         </dl>
-        <h3 style="margin-top:28px">How we work</h3>
+        <details class="more"><summary>How we work: our principles</summary>
         <p>We follow the seven cooperative principles of the International Cooperative Alliance: voluntary and open membership, democratic member control, member economic participation, autonomy, education and training, cooperation among cooperatives, and concern for community.</p>
         <p>The Society is non-partisan. It does not discriminate on grounds of sex, ethnicity, religion or political opinion in membership, leadership or service.</p>
+        </details>
       </div>
       <div>
         <h3>Our objectives</h3>
@@ -399,7 +408,8 @@ footer{background:var(--ink);color:#C9D1E3;padding-block:36px;font-size:.92rem}
             <li>Anyone who accepts the Society's Constitution and Bye-Laws</li>
             <li>Members of another vegetable marketing cooperative in the same area may join only with the Executive Committee's written agreement.</li>
           </ul>
-          <h3 style="margin-top:28px">What members get</h3>
+          <details class="more"><summary>What members get and what they commit to</summary>
+          <h3 style="margin-top:18px">What members get</h3>
           <ul>
             <li>Access to bulk buyers and better prices</li>
             <li>Aggregation, grading and marketing services</li>
@@ -417,6 +427,7 @@ footer{background:var(--ink);color:#C9D1E3;padding-block:36px;font-size:.92rem}
             <li>Attend General Meetings or send an apology</li>
             <li>To leave, give three months' written notice. Members cannot withdraw in their first two years without the Executive Committee's consent.</li>
           </ul>
+          </details>
         </div>
         <div>
           <h3>How to join</h3>
@@ -461,22 +472,23 @@ footer{background:var(--ink);color:#C9D1E3;padding-block:36px;font-size:.92rem}
       <div class="exec">
         <div class="person"><div class="role">Chairman</div><div class="name">Mr Abdul-Rahman Amidu</div></div>
         <div class="person"><div class="role">Vice Chairman</div><div class="name">Alhaji Alhassan Abdul-Rashid</div></div>
-        <div class="person"><div class="role">Secretary</div><div class="name">Sule Abdul Rahman</div></div>
+        <div class="person"><div class="role">Secretary</div><div class="name">Mr Sule Abdul Rahman</div></div>
         <div class="person"><div class="role">Treasurer</div><div class="name">Mr Alhassan Salman</div></div>
         <div class="person"><div class="role">Financial Secretary</div><div class="name">Mr Abdulai Mohammed</div></div>
-        <div class="person"><div class="role">Organiser</div><div class="name">Mohammed Habib</div></div>
+        <div class="person"><div class="role">Organiser</div><div class="name">Mr Mohammed Habib</div></div>
         <div class="person"><div class="role">Public Relations Officer</div><div class="name">Mr Alhassan Sadik</div></div>
-        <div class="person"><div class="role">Special Advisor</div><div class="name">Afa Abdul-Aziz</div></div>
-        <div class="person"><div class="role">Deputy Organiser</div><div class="name">Issah Seidu</div></div>
-        <div class="person"><div class="role">Deputy Treasurer</div><div class="name">Afa Ali</div></div>
-        <div class="person"><div class="role">Deputy Financial Secretary</div><div class="name">Afa Abdul Ghaniyu</div></div>
+        <div class="person"><div class="role">Special Advisor</div><div class="name">Mr Abdul-Aziz</div></div>
+        <div class="person"><div class="role">Deputy Organiser</div><div class="name">Mr Issah Seidu</div></div>
+        <div class="person"><div class="role">Deputy Treasurer</div><div class="name">Mr Ali</div></div>
+        <div class="person"><div class="role">Deputy Financial Secretary</div><div class="name">Mr Abdul Ghaniyu</div></div>
       </div>
-      <h3 style="margin-top:44px">How the Society is governed</h3>
+      <details class="more" style="margin-top:44px"><summary>How the Society is governed</summary>
       <div class="cards gov">
         <div class="card"><h3>General Meeting</h3><p>The highest authority. All members meet at least once a year to elect officers, approve the accounts and budget, and set fees and dues. One member, one vote.</p></div>
         <div class="card"><h3>Executive Committee</h3><p>Eleven officers, elected by secret ballot for three-year terms, run the Society's business and meet at least once a month.</p></div>
         <div class="card"><h3>Supervisory Committee and audit</h3><p>Three members outside the Executive check the books, cash and stock every quarter. The accounts are audited every year by or for the Registrar of Co-operatives.</p></div>
       </div>
+      </details>
     </div>
   </section>
 
