@@ -188,7 +188,8 @@ header{position:sticky;top:0;z-index:20;background:var(--green);color:var(--whit
 @media (max-width:700px){.card-show{grid-template-columns:1fr}}
 
 /* Executive */
-.exec{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:32px}
+.exec{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;max-width:900px;margin:32px auto 0}
+.exec .person{flex:0 0 calc((100% - 32px)/3)}
 .person{padding:0 0 16px;border:1px solid var(--line);border-radius:10px;overflow:hidden;text-align:center}
 .person img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:center top;background:var(--sand);margin-bottom:12px}
 .person .role,.person .name{padding:0 12px}
@@ -238,7 +239,6 @@ footer{background:var(--ink);color:#C9D1E3;padding-block:36px;font-size:.92rem}
   .hero-grid,.about-grid,.mem-grid,.contact-grid{grid-template-columns:1fr}
   .hero-badge{width:min(70%,280px);order:-1}
   .cards{grid-template-columns:1fr 1fr}
-  .exec{grid-template-columns:repeat(3,1fr)}
   .steps{grid-template-columns:1fr}
   .toggle{display:block}
   .menu{display:none;position:absolute;left:0;right:0;top:68px;background:var(--green);flex-direction:column;align-items:flex-start;padding:16px 20px 24px;border-bottom:3px solid var(--yellow)}
@@ -247,7 +247,8 @@ footer{background:var(--ink);color:#C9D1E3;padding-block:36px;font-size:.92rem}
 @media (max-width:560px){
   section{padding-block:56px}
   .cards{grid-template-columns:1fr}
-  .exec{grid-template-columns:repeat(3,1fr);gap:8px}
+  .exec{gap:8px}
+  .exec .person{flex-basis:calc((100% - 16px)/3)}
   .person{padding-bottom:10px}
   .person img{margin-bottom:8px}
   .person .role,.person .name{padding:0 4px}
