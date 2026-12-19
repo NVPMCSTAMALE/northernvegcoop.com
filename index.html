@@ -45,7 +45,6 @@
 <!--
   EDIT BEFORE LAUNCH (search for "UPDATE"):
   1. Email address: set up the info@northernvegcoop.com mailbox once the domain is bought.
-  2. Registration number in the footer.
   3. Crops list in "What we supply": confirm with the executive.
   5. Domain: buy northernvegcoop.com and point it at GitHub Pages (CNAME file is ready).
 -->
@@ -190,7 +189,9 @@ header{position:sticky;top:0;z-index:20;background:var(--green);color:var(--whit
 
 /* Executive */
 .exec{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:32px}
-.person{padding:18px;border:1px solid var(--line);border-radius:10px}
+.person{padding:0 0 16px;border:1px solid var(--line);border-radius:10px;overflow:hidden;text-align:center}
+.person img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center top;background:var(--sand);margin-bottom:12px}
+.person .role,.person .name{padding:0 12px}
 .person .role{font-family:var(--display);font-weight:600;letter-spacing:.1em;text-transform:uppercase;font-size:.85rem;color:var(--field)}
 .person .name{font-weight:600;margin-top:4px}
 
@@ -295,6 +296,7 @@ footer{background:var(--ink);color:#C9D1E3;padding-block:36px;font-size:.92rem}
         <dl class="facts">
           <dt>Legal name</dt><dd>Northern Vegetable Producers and Marketers Cooperative Society Ltd</dd>
           <dt>Registered under</dt><dd>Co-operative Societies Decree, 1968 (NLCD 252)</dd>
+          <dt>Registration no.</dt><dd>CS226051026</dd>
           <dt>Based in</dt><dd>Tamale, Northern Region, Ghana</dd>
           <dt>Liability</dt><dd>Limited: each member is liable only up to the shares they hold</dd>
         </dl>
@@ -470,17 +472,17 @@ footer{background:var(--ink);color:#C9D1E3;padding-block:36px;font-size:.92rem}
       <h2>Interim Executive Committee</h2>
       <p class="lead">Confirmed on 25 October 2026, this committee runs the Society until members elect the first Executive Committee at the first General Meeting.</p>
       <div class="exec">
-        <div class="person"><div class="role">Chairman</div><div class="name">Mr Abdul-Rahman Amidu</div></div>
-        <div class="person"><div class="role">Vice Chairman</div><div class="name">Alhaji Alhassan Abdul-Rashid</div></div>
-        <div class="person"><div class="role">Secretary</div><div class="name">Mr Sule Abdul Rahman</div></div>
-        <div class="person"><div class="role">Treasurer</div><div class="name">Mr Alhassan Salman</div></div>
-        <div class="person"><div class="role">Financial Secretary</div><div class="name">Mr Abdulai Mohammed</div></div>
-        <div class="person"><div class="role">Organiser</div><div class="name">Mr Mohammed Habib</div></div>
-        <div class="person"><div class="role">Public Relations Officer</div><div class="name">Mr Alhassan Sadik</div></div>
-        <div class="person"><div class="role">Special Advisor</div><div class="name">Mr Anim Abdul-Aziz</div></div>
-        <div class="person"><div class="role">Deputy Organiser</div><div class="name">Mr Issah Seidu</div></div>
-        <div class="person"><div class="role">Deputy Treasurer</div><div class="name">Mr Alhassan Khalid</div></div>
-        <div class="person"><div class="role">Deputy Financial Secretary</div><div class="name">Mr Iddrisu Abdul-Ganiu</div></div>
+        <div class="person"><img src="assets/exec/abdul-rahman-amidu.jpg" alt="Mr Abdul-Rahman Amidu" width="400" height="500" loading="lazy"><div class="role">Chairman</div><div class="name">Mr Abdul-Rahman Amidu</div></div>
+        <div class="person"><img src="assets/exec/alhassan-abdul-rashid.jpg" alt="Alhaji Alhassan Abdul-Rashid" width="400" height="500" loading="lazy"><div class="role">Vice Chairman</div><div class="name">Alhaji Alhassan Abdul-Rashid</div></div>
+        <div class="person"><img src="assets/exec/sule-abdul-rahman.jpg" alt="Mr Sule Abdul Rahman" width="400" height="500" loading="lazy"><div class="role">Secretary</div><div class="name">Mr Sule Abdul Rahman</div></div>
+        <div class="person"><img src="assets/exec/alhassan-salman.jpg" alt="Mr Alhassan Salman" width="400" height="500" loading="lazy"><div class="role">Treasurer</div><div class="name">Mr Alhassan Salman</div></div>
+        <div class="person"><img src="assets/exec/abdulai-mohammed.jpg" alt="Mr Abdulai Mohammed" width="400" height="500" loading="lazy"><div class="role">Financial Secretary</div><div class="name">Mr Abdulai Mohammed</div></div>
+        <div class="person"><img src="assets/exec/mohammed-habib.jpg" alt="Mr Mohammed Habib" width="400" height="500" loading="lazy"><div class="role">Organiser</div><div class="name">Mr Mohammed Habib</div></div>
+        <div class="person"><img src="assets/exec/alhassan-sadik.jpg" alt="Mr Alhassan Sadik" width="400" height="500" loading="lazy"><div class="role">Public Relations Officer</div><div class="name">Mr Alhassan Sadik</div></div>
+        <div class="person"><img src="assets/exec/anim-abdul-aziz.jpg" alt="Mr Anim Abdul-Aziz" width="400" height="500" loading="lazy"><div class="role">Special Advisor</div><div class="name">Mr Anim Abdul-Aziz</div></div>
+        <div class="person"><img src="assets/exec/issah-seidu.jpg" alt="Mr Issah Seidu" width="400" height="500" loading="lazy"><div class="role">Deputy Organiser</div><div class="name">Mr Issah Seidu</div></div>
+        <div class="person"><img src="assets/exec/alhassan-khalid.jpg" alt="Mr Alhassan Khalid" width="400" height="500" loading="lazy"><div class="role">Deputy Treasurer</div><div class="name">Mr Alhassan Khalid</div></div>
+        <div class="person"><img src="assets/exec/iddrisu-abdul-ganiu.jpg" alt="Mr Iddrisu Abdul-Ganiu" width="400" height="500" loading="lazy"><div class="role">Deputy Financial Secretary</div><div class="name">Mr Iddrisu Abdul-Ganiu</div></div>
       </div>
       <details class="more" style="margin-top:44px"><summary>How the Society is governed</summary>
       <div class="cards gov">
@@ -527,7 +529,7 @@ footer{background:var(--ink);color:#C9D1E3;padding-block:36px;font-size:.92rem}
   <div class="wrap foot">
     <div><strong>Northern Vegetable Producers and Marketers Cooperative Society Ltd</strong><br>
       <em class="foot-slogan">From our fields to your market.</em><br>
-      Tamale, Northern Region, Ghana<!-- UPDATE: add " · Registration No. XXXX" --></div>
+      Tamale, Northern Region, Ghana · Registration No. CS226051026</div>
     <div>© <span id="yr">2026</span> NVPMCS Ltd · <a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms of use</a> · <a href="#top">Back to top</a></div>
   </div>
 </footer>
